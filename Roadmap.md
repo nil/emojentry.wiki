@@ -1,4 +1,4 @@
-**This is the open list of the tasks that should be completed in order to release the next version.**
+**This is the open list of the tasks that should be completed in order to release the next version. This list includes issues and future features.**
 
 * Change the "about" section in homepage
 * Add more emojis
