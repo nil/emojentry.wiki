@@ -18,3 +18,8 @@
 * Redesign the filter buttons
 * Look for a better filter system (without hiding any element)
 * Improve the Search UX
+
+
+***
+
+*Open a [new issue](https://github.com/nil/emojist/issues) or make a [Pull Request](https://github.com/nil/emojist/pulls) to suggest a change.*
