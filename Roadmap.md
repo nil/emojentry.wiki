@@ -18,6 +18,7 @@
 * Redesign the filter buttons
 * Look for a better filter system (without hiding any element)
 * Improve the Search UX
+* Redesign the Footer
 
 
 ***
