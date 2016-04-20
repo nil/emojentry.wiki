@@ -12,14 +12,13 @@
 * Change the color palette
 * Redesign the pages which aren't the homepage
 * Make it full responsive
-* Emojis on iPad not showing in the correct size [(#1)](https://github.com/nil/emojist/issues/1)
 * Create a favicon
 * Complete the <head>
 * Redesign the filter buttons
 * Look for a better filter system (without hiding any element)
 * Improve the Search UX
 * Redesign the Footer
-
+* Emojis' padding don't change on smaller screens, change that.
 
 ***
 
