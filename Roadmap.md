@@ -13,12 +13,13 @@
 * Redesign the pages which aren't the homepage
 * Make it full responsive
 * Create a favicon
-* Complete the <head>
+* Complete the `<head>`
 * Redesign the filter buttons
 * Look for a better filter system (without hiding any element)
 * Improve the Search UX
 * Redesign the Footer
-* Emojis' padding don't change on smaller screens, change that.
+* Let the user choose between Fuzzy Search and Normal Search
+* Look for a way to show emojis with skins
 
 ***
 
