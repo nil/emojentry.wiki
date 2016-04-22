@@ -15,7 +15,6 @@
 * Create a favicon
 * Complete the `<head>`
 * Redesign the filter buttons
-* Look for a better filter system (without hiding any element)
 * Improve the Search UX
 * Redesign the Footer
 * Let the user choose between Fuzzy Search and Normal Search
