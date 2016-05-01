@@ -4,17 +4,11 @@
 * Add more emojis
 * Add Unicode
 * Add emoji shortcode
-* Link emojis to Emojipedia.
-* Create a "copy" button for every emoji
 * Add the option to change the layout or the emoji's codes display
 * Show the numbers of emojis next to the search bar
-* Rebrand Emojist
-* Change the color palette
 * Redesign the pages which aren't the homepage
 * Make it full responsive
-* Create a favicon
 * Complete the `<head>`
-* Redesign the filter buttons
 * Improve the Search UX
 * Redesign the Footer
 * Let the user choose between Fuzzy Search and Normal Search
