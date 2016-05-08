@@ -10,10 +10,9 @@
 * Make it full responsive
 * Complete the `<head>`
 * Improve the Search UX
-* Redesign the Footer
 * Let the user choose between Fuzzy Search and Normal Search
 * Look for a way to show emojis with skins
 
 ***
 
-*Open a [new issue](https://github.com/nil/emojist/issues) or make a [Pull Request](https://github.com/nil/emojist/pulls) to suggest a change.*
+*Open a [new issue](https://github.com/nil/emojist/issues/new) or make a [Pull Request](https://github.com/nil/emojist/pulls) to suggest a change.*
