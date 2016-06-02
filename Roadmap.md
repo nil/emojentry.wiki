@@ -2,13 +2,10 @@
 
 * Change the "about" section in homepage
 * Add more emojis
-* Add Unicode
 * Add emoji shortcode
 * Add the option to change the layout or the emoji's codes display
 * Show the numbers of emojis next to the search bar
 * Redesign the pages which aren't the homepage
-* Make it full responsive
-* Complete the `<head>`
 * Improve the Search UX
 * Let the user choose between Fuzzy Search and Normal Search
 * Look for a way to show emojis with skins
